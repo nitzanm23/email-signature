@@ -73,9 +73,10 @@ copy `index.html` to a file ending in `.local.html` and add your details there.
 
 ```text
 email-signature/
-├── index.html      # The signature (public version)
-├── assets/         # Images the signature loads, sized for email
-├── originals/      # Full-size source images
+├── .nojekyll       # publish the files as they are, without a Jekyll build
+├── index.html      # the signature (public version)
+├── assets/         # images the signature loads, sized for email
+├── originals/      # full-size source images
 └── docs/           # README preview and branding
 ```
 
