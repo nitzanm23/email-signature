@@ -34,6 +34,8 @@ inlined on every element, and images with fixed sizes.
 GitHub Pages hosts the page and the images. The signature loads its images from those public URLs,
 so they still show up after it is pasted into a mail client.
 
+---
+
 ## 🧠 Technical Notes
 
 - **Table layout.** Every table has `role="presentation"`, so screen readers skip the layout and
@@ -47,6 +49,8 @@ so they still show up after it is pasted into a mail client.
 - **Sharp on high-DPI screens.** Every image is saved at exactly 3× its display size, and the files
   stay small (the logo is 27 KB).
 - **Alt text** on every image, for clients that block images by default.
+
+---
 
 ## 🚀 Usage
 
@@ -63,11 +67,15 @@ so they still show up after it is pasted into a mail client.
 
 4. Send a test email to yourself, and check it on both desktop and mobile.
 
+---
+
 ## 🔒 Privacy
 
 The public version does not include my phone number. I keep a private copy with it in
 `index.local.html`, which `.gitignore` keeps out of the repository. To make your own private copy,
 copy `index.html` to a file ending in `.local.html` and add your details there.
+
+---
 
 ## 📁 Project Structure
 
@@ -80,10 +88,14 @@ email-signature/
 └── docs/           # README preview and branding
 ```
 
+---
+
 ## 🙏 Credits & License
 
 The logo, the handwritten signature, and the images in this repository are my own and are not
 licensed for reuse. The LinkedIn and GitHub icons are those companies' trademarks.
+
+---
 
 ## 👤 About Me
 
